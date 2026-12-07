@@ -1,1 +1,5 @@
+<<<<<<< Updated upstream
 chnaged
+=======
+New txt of a repo
+>>>>>>> Stashed changes
